@@ -1,0 +1,53 @@
+[package]
+name = "cloudreve-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+tokio = { workspace = true }
+reqwest = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+url = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+rusqlite = { workspace = true }
+sha2 = { workspace = true }
+sha1 = { workspace = true }
+md5 = { workspace = true }
+hmac = { workspace = true }
+aes-gcm = { workspace = true }
+argon2 = { workspace = true }
+dirs = { workspace = true }
+walkdir = { workspace = true }
+tempfile = { workspace = true }
+parking_lot = { workspace = true }
+dashmap = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+
+# 额外依赖
+futures = "0.3"
+bytes = "1"
+tokio-util = { version = "0.7", features = ["codec", "io"] }
+tokio-stream = { version = "0.1", features = ["sync"] }
+async-trait = "0.1"
+notify = "6"
+globset = "0.4"
+cron = "0.12"
+http = "1"
+mime = "0.3"
+base64 = "0.22"
+hex = "0.4"
+rand = "0.8"
+crossbeam-channel = "0.5"
+num_cpus = "1"
+
+[dev-dependencies]
+wiremock = { workspace = true }
+mockall = { workspace = true }
+tokio-test = "0.4"
