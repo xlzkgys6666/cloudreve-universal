@@ -1,0 +1,21 @@
+[package]
+name = "cloudreve-android"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+cloudreve-core = { path = "../../../crates/cloudreve-core" }
+cloudreve-tauri = { path = "../../../crates/cloudreve-tauri" }
+tauri = { workspace = true }
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+
+[lib]
+name = "cloudreve_android_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]

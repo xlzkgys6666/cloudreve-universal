@@ -1,0 +1,31 @@
+{
+  "identifier": "com.cloudreve.universal.android",
+  "productName": "Cloudreve",
+  "version": "0.2.0",
+  "build": {
+    "frontendDist": "../../desktop/ui/dist",
+    "devUrl": "http://localhost:5173",
+    "beforeDevCommand": "cd ../../desktop/ui && npm run dev",
+    "beforeBuildCommand": "cd ../../desktop/ui && npm run build"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": []
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["apk"],
+    "icon": [
+      "../../../icons/32x32.png",
+      "../../../icons/128x128.png",
+      "../../../icons/128x128@2x.png"
+    ],
+    "android": {
+      "minSdkVersion": 24,
+      "targetSdkVersion": 34,
+      "compileSdkVersion": 34,
+      "ndkVersion": "26.1.10909125",
+      "buildToolsVersion": "34.0.0"
+    }
+  }
+}

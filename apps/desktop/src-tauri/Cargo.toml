@@ -1,0 +1,29 @@
+[package]
+name = "cloudreve-desktop"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[build-dependencies]
+tauri-build = { workspace = true }
+
+[dependencies]
+cloudreve-core = { path = "../../../crates/cloudreve-core" }
+cloudreve-tauri = { path = "../../../crates/cloudreve-tauri" }
+tauri = { workspace = true, features = ["protocol-asset", "windows7-compat"] }
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+
+# Windows 7 兼容
+tauri-winrt-notification = { version = "0.2", optional = true }
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
+portable = []
