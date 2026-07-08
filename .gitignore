@@ -1,0 +1,34 @@
+# 编译产物
+/target
+/Cargo.lock
+
+# 前端
+node_modules/
+dist/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 本地数据（便携版）
+portable_data/
+*.db
+*.db-journal
+
+# 发布产物
+/release/
+*.exe
+*.msi
+*.apk
+*.zip
+
+# 临时文件
+*.tmp
+*.temp

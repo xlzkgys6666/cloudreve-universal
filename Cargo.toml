@@ -1,0 +1,57 @@
+[workspace]
+members = [
+    "crates/cloudreve-core",
+    "crates/cloudreve-cli",
+    "crates/cloudreve-tauri",
+    "apps/desktop/src-tauri",
+    "apps/android/src-tauri",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.2.0"
+edition = "2021"
+rust-version = "1.75"
+license = "MIT"
+
+[workspace.dependencies]
+# 异步运行时
+tokio = { version = "1", features = ["full"] }
+# HTTP 客户端
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls", "cookies", "multipart", "stream"] }
+# 序列化
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# URL 处理
+url = { version = "2", features = ["serde"] }
+# 错误处理
+thiserror = "1"
+anyhow = "1"
+# 工具
+uuid = { version = "1", features = ["v4", "serde"] }
+chrono = { version = "0.4", features = ["serde"] }
+# 数据库
+rusqlite = { version = "0.31", features = ["bundled"] }
+# 加密
+sha2 = "0.10"
+sha1 = "0.10"
+md5 = "0.7"
+hmac = "0.12"
+aes-gcm = "0.10"
+argon2 = "0.5"
+# 文件/路径
+dirs = "5"
+walkdir = "2"
+tempfile = "3"
+# 并发
+parking_lot = "0.12"
+dashmap = "6"
+# 日志
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+# 测试
+wiremock = "0.6"
+mockall = "0.13"
+# Tauri
+tauri = { version = "2", features = [] }
+tauri-build = { version = "2" }
